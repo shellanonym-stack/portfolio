@@ -124,8 +124,7 @@ npm run type-check
 ```
 
 ## 📄 License
-
-This project is open source and available under the MIT License.
+contact me
 
 ## 👨‍💻 Author
 
