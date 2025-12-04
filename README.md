@@ -130,9 +130,8 @@ This project is open source and available under the MIT License.
 ## 👨‍💻 Author
 
 **Agung**
-- Email: agung@example.com
-- GitHub: [@agung](https://github.com/agung)
-- LinkedIn: [Agung](https://linkedin.com/in/agung)
+- Email: agungmuhamad825@gmail.com
+- Instagram: [Agung](https://www.instagram.com/agungmuhamad825/)
 
 ---
 
